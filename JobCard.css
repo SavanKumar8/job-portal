@@ -1,0 +1,107 @@
+
+.job-card {
+  background: #f9f9f9;
+  border-radius: 16px;
+  padding: 18px;
+  box-shadow: 0 10px 25px rgba(68, 66, 66, 0.08);
+  transition: all 0.3s ease;
+  border: 1px solid #f0f0f0;
+}
+
+.job-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 15px 35px rgba(0,0,0,0.12);
+}
+
+
+
+.job-header {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+}
+
+.logo {
+  width: 65px;
+  height: 65px;
+  border-radius: 12px;
+  object-fit: cover;
+  border: 1px solid #eee;
+}
+
+h3 {
+  margin: 0;
+  font-size: 18px;
+  color: #111;
+}
+
+.company {
+  margin: 2px 0 0 0;
+  font-size: 14px;
+  color: #666;
+}
+
+.desc {
+  margin-top: 12px;
+  font-size: 14px;
+  color: #444;
+  line-height: 1.5;
+}
+
+.salary {
+  margin-top: 12px;
+  display: inline-block;
+  background: #e8f5e9;
+  color: #1b5e20;
+  padding: 6px 10px;
+  border-radius: 8px;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.location
+{
+   margin-top: 12px;
+  font-size: 14px;
+  color: #444;
+  line-height: 1.5;
+}
+
+.apply-btn {
+  margin-top: 15px;
+  width: 100%;
+  padding: 10px;
+  border: none;
+  border-radius: 10px;
+  background: linear-gradient(135deg, #42e695, #3bb2b8);
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.apply-btn:hover {
+  opacity: 0.9;
+}
+
+
+.type
+{
+  font-size: 16px;
+  color: black;
+  font-weight: 300;
+  font-family: Georgia, 'Times New Roman', Times, serif;
+  background: linear-gradient(135deg, #42e695, #3bb2b8);
+  border-radius: 6px;
+  width:90px;
+  height:30px;
+  padding: 5px;
+  margin-top:8px;
+}
+.respons
+{
+   background: white;
+  padding: 20px;
+  border-radius: 16px;
+  overflow-wrap: break-word;
+}
